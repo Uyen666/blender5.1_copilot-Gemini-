@@ -1,13 +1,45 @@
-# Blender 5.1 Gemini Copilot 🚀
+<h1 align="center">Blender 5.1 Gemini Copilot</h1>
 
-[![Blender Version](https://img.shields.io/badge/Blender-5.1%2B%20%7C%204.x-orange.svg)](https://www.blender.org/)
-[![Gemini API](https://img.shields.io/badge/Google%20Gemini-3.6%20Flash%20%2F%203.5%20Flash--Lite-blue.svg)](https://ai.google.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.11%2B-yellow.svg)](https://python.org)
+<p align="center">
+  <strong>Asynchronous Natural-Language AI 3D Modeling Add-on for Blender 5.x / 4.x Powered by Google Gemini</strong><br />
+  專為 Blender 5.x（向下相容 4.x）打造的次世代非同步自然語言 AI 智慧建模外掛
+</p>
 
-**Blender 5.1 Gemini Copilot** 是一款專為 Blender 5.x（向下相容 4.x）打造的次世代 AI 智慧建模外掛。透過整合 Google 最新一代 **Gemini 3.x API**，使用者只需輸入自然語言提示詞，AI 即可在背景即時生成專業、乾淨的 Blender Python（`bpy`）腳本並自動安全執行，實現「動口即建模」的流暢創作體驗。
+<p align="center">
+  <img src="https://img.shields.io/badge/Blender-5.1%2B%20%7C%204.x-E87D0D.svg?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini%203.x-4285F4.svg?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-brightgreen.svg?style=flat-square" alt="MIT License" /></a>
+</p>
+
+<p align="center">
+  <a href="#-english">English</a> · <a href="#-繁體中文">繁體中文</a> · <a href="#-安裝指南-installation">Installation</a>
+</p>
 
 ---
+
+## 🇺🇸 English
+
+### Overview
+
+**Blender 5.1 Gemini Copilot** brings non-blocking natural-language 3D modeling directly into Blender's 3D Viewport N-Panel (`gemini_copilot.py`). Describe what you want to create, and the add-on generates, validates, sanitizes, and executes clean `bpy` Python scripts safely in the background.
+
+- **Non-Blocking Async Execution**: Uses `threading.Thread` + `bpy.app.timers` so Blender never freezes while waiting on API calls.
+- **Thought Filtering & AST Pre-Validation**: Strips reasoning/thought blocks from Gemini 3.x responses and validates syntax with `ast.parse` before execution.
+- **Blender 5.x Polyfills & Auto-Sanitizer**: Automatically bridges deprecated `bpy` / `bmesh` patterns hallucinated by LLMs, auto-invokes uncalled `create_*()` / `main()` builders, and protects existing scene objects.
+- **Auto-Failover, Caching & Full Undo**: Automatically fails over on HTTP `429`/`503` to `gemini-3.5-flash-lite`, caches session prompts (0-token repeats), pushes `bpy.ops.ed.undo_push` for one-step `Ctrl+Z` rollback, auto-focuses newly created meshes, and includes 0-token offline starter templates.
+
+### Quick Install
+
+1. Download `gemini_copilot.py`.
+2. In Blender, go to **Edit → Preferences → Add-ons → Install from Disk...** and select `gemini_copilot.py` (or a `.zip` containing it).
+3. Enable **Development: Gemini Blender Copilot**, press `N` in the 3D Viewport, open the **Gemini Copilot** tab, and paste your [Google AI Studio API Key](https://aistudio.google.com/).
+
+---
+
+## 🇹🇼 繁體中文
+
+**Blender 5.1 Gemini Copilot** 是一款專為 Blender 5.x（向下相容 4.x）打造的次世代 AI 智慧建模外掛。透過整合 **Google Gemini 3.x API**，使用者只需輸入自然語言提示詞，即可在背景即時生成專業、乾淨的 `bpy` 腳本並安全執行。
 
 ## 🌟 核心特色 (Key Features)
 
