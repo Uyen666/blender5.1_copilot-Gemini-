@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Uyen666/blender5.1_copilot-Gemini-/releases/latest"><img src="https://img.shields.io/github/v/release/Uyen666/blender5.1_copilot-Gemini-?style=flat-square&color=2ea043&label=Download" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Blender-5.1%2B%20%7C%204.x-E87D0D.svg?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
   <img src="https://img.shields.io/badge/AI-Google%20Gemini%203.x-4285F4.svg?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -13,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#-english">English</a> · <a href="#-繁體中文">繁體中文</a> · <a href="#-安裝指南-installation">Installation</a>
+  <a href="#-english">English</a> · <a href="#-繁體中文">繁體中文</a> · <a href="https://github.com/Uyen666/blender5.1_copilot-Gemini-/releases/latest"><strong>⬇ Download Add-on ZIP / 下載外掛</strong></a>
 </p>
 
 ---
